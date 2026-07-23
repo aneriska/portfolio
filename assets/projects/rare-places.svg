@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0f172a"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="16" stdDeviation="18" flood-opacity=".25"/></filter></defs>
+  <rect width="1200" height="720" rx="38" fill="url(#g)"/>
+  <path d="M90 585C250 455 360 520 515 390S790 255 1115 110" fill="none" stroke="#93c5fd" stroke-width="18" stroke-linecap="round" stroke-dasharray="2 36"/>
+  <g filter="url(#s)"><rect x="770" y="90" width="280" height="520" rx="38" fill="#f8fafc"/><rect x="792" y="134" width="236" height="365" rx="22" fill="#dbeafe"/>
+  <path d="M805 420c65-70 115-85 204-180" fill="none" stroke="#2563eb" stroke-width="9" stroke-linecap="round"/>
+  <g fill="#ef4444"><path d="M864 250c0 38-42 75-42 75s-42-37-42-75a42 42 0 1 1 84 0z"/><circle cx="822" cy="250" r="14" fill="#fff"/><path d="M1005 191c0 38-42 75-42 75s-42-37-42-75a42 42 0 1 1 84 0z"/><circle cx="963" cy="191" r="14" fill="#fff"/></g>
+  <rect x="812" y="525" width="196" height="28" rx="14" fill="#cbd5e1"/><rect x="850" y="570" width="120" height="14" rx="7" fill="#e2e8f0"/></g>
+  <g fill="#f8fafc"><circle cx="230" cy="205" r="78" opacity=".08"/><circle cx="230" cy="205" r="48" opacity=".14"/><path d="M230 132a73 73 0 0 1 73 73c0 66-73 134-73 134s-73-68-73-134a73 73 0 0 1 73-73z" opacity=".9"/><circle cx="230" cy="205" r="25" fill="#1e40af"/></g>
+  <text x="92" y="550" fill="#fff" font-family="system-ui,sans-serif" font-size="58" font-weight="700">Rare Places</text><text x="95" y="606" fill="#bfdbfe" font-family="system-ui,sans-serif" font-size="30">маршруты · карты · пользовательский контент</text>
+</svg>

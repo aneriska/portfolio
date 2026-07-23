@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Портфолио Сирены Гарафутдиновой — embedded-разработка, firmware, hardware design, Python, web и инженерные проекты." />
+  <meta name="theme-color" content="#f8fafc" />
+  <title>Сирена Гарафутдинова — Embedded Developer & Engineer</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <div class="page-noise" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Основная навигация">
+      <a class="brand" href="#top" aria-label="На главную">
+        <span class="brand-mark">SG</span>
+        <span class="brand-copy"><strong>Sirena</strong><small>embedded · firmware · hardware</small></span>
+      </a>
+
+      <button class="menu-toggle icon-button" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#about" data-i18n="navAbout">Обо мне</a>
+        <a href="#experience" data-i18n="navExperience">Опыт</a>
+        <a href="#courses" data-i18n="navCourses">Обучение</a>
+        <a href="#projects" data-i18n="navProjects">Проекты</a>
+        <a href="#publications" data-i18n="navPublications">Публикации</a>
+        <a href="#awards" data-i18n="navAwards">Портфолио</a>
+        <a href="#contact" data-i18n="navContact">Контакты</a>
+      </div>
+
+      <div class="nav-tools">
+        <button class="lang-toggle text-button" type="button" aria-label="Switch language">EN</button>
+        <button class="theme-toggle icon-button" type="button" aria-label="Переключить тему">
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero container">
+      <div class="hero-copy reveal">
+        <p class="eyebrow" data-i18n="heroEyebrow">Embedded · Firmware · Hardware · Fullstack</p>
+        <h1><span data-i18n="heroHello">Привет, я</span> <em>Сирена</em>.</h1>
+        <p class="hero-lead" data-i18n="heroLead">Разрабатываю электронные и программно-аппаратные системы: схемы, платы, прошивки и испытания. Также создаю сайты, приложения и ботов.</p>
+        <div class="hero-tags" aria-label="Ключевые направления">
+          <span>Embedded C/C++</span><span>STM32 / GD32</span><span>PCB / Altium</span><span>Python</span><span>Web</span>
+        </div>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects" data-i18n="viewProjects">Смотреть проекты</a>
+          <a class="button ghost" href="assets/docs/Sirena_Garafutdinova_Fullstack_CV.pdf" target="_blank" rel="noopener" data-i18n="downloadCv">Скачать резюме</a>
+        </div>
+        <div class="availability"><span class="pulse"></span><span data-i18n="availability">Открыта к удалённой и гибридной работе</span></div>
+      </div>
+
+      <div class="hero-visual reveal" data-delay="150">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <figure class="portrait-card">
+          <img src="assets/profile.webp" alt="Сирена Гарафутдинова" width="720" height="900" />
+          <figcaption><strong>Гарафутдинова Сирена</strong><span data-i18n="heroRole">Embedded Developer & Electronics Engineer · Казань</span></figcaption>
+        </figure>
+        <div class="floating-card code-card" aria-hidden="true"><span>const idea =</span><strong>build();</strong></div>
+        <div class="floating-card stack-card" aria-hidden="true"><span>HTML · CSS · JS</span><span>Python · C/C++</span></div>
+      </div>
+    </section>
+
+    <section class="stats container reveal" aria-label="Ключевые показатели">
+      <article><strong data-counter="37">0</strong><span data-i18n="statPublications">публикаций</span></article>
+      <article><strong data-counter="5">0</strong><span data-i18n="statVak">статей ВАК</span></article>
+      <article><strong data-counter="2">0</strong><span data-i18n="statSoftware">свидетельства на ПО</span></article>
+      <article><strong data-counter="4">0</strong><span data-i18n="statExperience">года опыта</span></article>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="aboutEyebrow">Профиль</p>
+        <h2 data-i18n="aboutTitle">Embedded-разработчик и инженер программно-аппаратных систем</h2>
+        <p data-i18n="aboutIntro">Ключевая специализация — embedded и электроника: схемотехника, PCB, firmware, отладка и испытания. Web, Python и мобильная разработка дополняют инженерный профиль.</p>
+      </div>
+      <div class="about-grid">
+        <article class="about-story glass reveal">
+          <p data-i18n="aboutP1">Ключевой опыт — полный цикл разработки электронных устройств: архитектура, расчёты, схемотехника, подбор компонентов, PCB, сборка, bring-up, firmware, испытания и документация.</p>
+          <p data-i18n="aboutP2">Работаю с C/C++, STM32/GD32/ESP32/Arduino, SWD/JTAG, Flash и интерфейсами SPI, I²C, UART/USART, RS-485, ARINC 664; проектирую платы в Altium Designer и отлаживаю реальные макеты.</p>
+          <p data-i18n="aboutP3">Дополнительно занимаюсь Python, веб-разработкой, Android-приложениями и ботами. Это помогает создавать не отдельные модули, а целостные программно-аппаратные решения.</p>
+          <div class="about-links">
+            <a href="assets/docs/Sirena_Garafutdinova_Embedded_CV.pdf" target="_blank" rel="noopener" data-i18n="embeddedCv">Embedded-резюме ↗</a>
+            <a href="assets/docs/Bachelor_Diploma_with_Honors.pdf" target="_blank" rel="noopener" data-i18n="diplomaLink">Диплом с отличием ↗</a>
+          </div>
+        </article>
+        <div class="competencies reveal" data-delay="120">
+          <article class="primary-competency"><span class="competency-icon">⚡</span><div><h3>Embedded & Firmware</h3><p>C/C++, STM32, GD32, ESP32, Arduino, SWD/JTAG, Flash, драйверы и периферия.</p></div></article>
+          <article class="primary-competency"><span class="competency-icon">▦</span><div><h3>Hardware & PCB</h3><p>Схемотехника, Altium Designer, подбор компонентов, SMD-пайка, bring-up и лабораторная отладка.</p></div></article>
+          <article><span class="competency-icon">{ }</span><div><h3>Python & Automation</h3><p>ООП, скрипты, Telegram/Discord-боты, API, обработка данных и инженерные утилиты.</p></div></article>
+          <article><span class="competency-icon">⌘</span><div><h3>Web & Mobile</h3><p>HTML/CSS/JavaScript, SQL, REST API, Android Studio, Java и Kotlin.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="skillsEyebrow">Инструменты</p>
+          <h2 data-i18n="skillsTitle">Технологический стек</h2>
+        </div>
+        <div class="skills-grid reveal" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <section class="section container" id="experience">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="experienceEyebrow">Карьера</p>
+        <h2 data-i18n="experienceTitle">Опыт работы</h2>
+        <p data-i18n="experienceIntro">Путь от цифровых сервисов и онлайн-образования к управлению IT-направлением и разработке электронных систем.</p>
+      </div>
+      <div class="timeline" id="experience-list"></div>
+    </section>
+
+    <section class="section container courses-section" id="courses">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="coursesEyebrow">Повышение квалификации</p>
+        <h2 data-i18n="coursesTitle">Дополнительное профессиональное образование</h2>
+        <p data-i18n="coursesIntro">Программы по embedded-разработке, цифровому проектированию, информационным системам, Python, инженерному английскому и управлению технологическими проектами.</p>
+      </div>
+      <div class="courses-grid" id="courses-grid"></div>
+    </section>
+
+    <section class="section section-dark" id="projects">
+      <div class="container">
+        <div class="section-heading inverse reveal">
+          <p class="eyebrow" data-i18n="projectsEyebrow">Selected work</p>
+          <h2 data-i18n="projectsTitle">Проекты</h2>
+          <p data-i18n="projectsIntro">В первую очередь embedded, firmware, электроника и assistive-tech; также web, Android, Python-боты и хакатонные проекты.</p>
+        </div>
+        <div class="filter-bar reveal" role="group" aria-label="Фильтр проектов" id="project-filters"></div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <section class="section container" id="publications">
+      <div class="publications-layout">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="publicationsEyebrow">Research</p>
+          <h2 data-i18n="publicationsTitle">Научные публикации</h2>
+          <p data-i18n="publicationsIntro">37 публикаций, включая 5 статей ВАК, и 2 свидетельства о государственной регистрации программного обеспечения.</p>
+          <a class="button primary" href="https://elibrary.ru/author_items.asp?authorid=1221129" target="_blank" rel="noopener" data-i18n="elibraryButton">Открыть полный список в eLibrary</a>
+        </div>
+        <div class="research-topics reveal" data-delay="100">
+          <h3 data-i18n="researchTopics">Основные тематики</h3>
+          <div class="topic-list" id="research-topics"></div>
+        </div>
+      </div>
+      <div class="publication-strip reveal" id="publication-strip" aria-label="Превью публикаций"></div>
+    </section>
+
+    <section class="section section-tint" id="awards">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="awardsEyebrow">Achievements</p>
+          <h2 data-i18n="awardsTitle">Дипломы, сертификаты и награды</h2>
+          <p data-i18n="awardsIntro">Документы представлены отдельно: нажмите на карточку, чтобы открыть изображение полностью.</p>
+        </div>
+        <div class="achievement-highlights reveal" id="achievement-highlights"></div>
+        <div class="filter-bar light reveal" id="award-filters" role="group" aria-label="Фильтр наград"></div>
+        <div class="awards-grid" id="awards-grid"></div>
+        <div class="center"><button class="button ghost" id="load-more-awards" type="button" data-i18n="showMore">Показать ещё</button></div>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <div class="contact-panel reveal">
+        <div>
+          <p class="eyebrow" data-i18n="contactEyebrow">Связаться</p>
+          <h2 data-i18n="contactTitle">Обсудим проект или вакансию</h2>
+          <p data-i18n="contactText">Казань · полная занятость · удалённый или гибридный формат.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="contact-link" href="mailto:khakimsiiln04@mail.ru"><span>Email</span><strong>khakimsiiln04@mail.ru</strong></a>
+          <a class="contact-link" href="tel:+79534894927"><span data-i18n="phone">Телефон</span><strong>+7 953 489-49-27</strong></a>
+          <button class="contact-link copy-email" type="button"><span data-i18n="quickAction">Быстрое действие</span><strong data-i18n="copyEmail">Скопировать email</strong></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container"><span>© <span id="year"></span> Sirena Garafutdinova</span><span data-i18n="footerText">Создано для GitHub Pages · HTML / CSS / JavaScript</span></div>
+  </footer>
+
+  <button class="back-to-top icon-button" type="button" aria-label="Наверх">↑</button>
+
+  <dialog class="modal" id="project-modal">
+    <button class="modal-close" type="button" aria-label="Закрыть">×</button>
+    <div class="modal-media"><img class="modal-main-image" src="" alt="" /><div class="modal-gallery" aria-label="Галерея проекта"></div></div>
+    <div class="modal-copy"><p class="modal-kicker"></p><h2></h2><p class="modal-description"></p><div class="modal-details"></div><div class="modal-tags"></div></div>
+  </dialog>
+
+  <dialog class="image-modal" id="image-modal">
+    <button class="modal-close" type="button" aria-label="Закрыть">×</button>
+    <img src="" alt="" />
+    <div><h3></h3><p></p></div>
+  </dialog>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
